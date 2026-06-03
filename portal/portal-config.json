@@ -1,0 +1,2178 @@
+{
+    "portal": {
+        "name": "Portale Servizi al Cittadino",
+        "subtitle": "Gestisci le tue pratiche e accedi ai servizi online",
+        "ente": "ATC - PORTALE PAxis",
+        "logo": null,
+        "colors": {
+            "primary": "#1a3a6b",
+            "secondary": "#a78bfa",
+            "accent": "#28a745"
+        },
+        "menu": {
+            "showFAQ": true,
+            "showDocuments": true,
+            "showServiceContracts": false
+        },
+        "footer": {
+            "text": "Portale Servizi al Cittadino",
+            "year": "2026"
+        },
+        "location": {
+            "address": "Piazza del Comune, 1",
+            "city": "Comune",
+            "phone": "0000 000000"
+        },
+        "ente_info": {
+            "nome": "Comune di Demo",
+            "indirizzo": "Via Roma 1, 00100 Roma",
+            "telefono": "06 12345678",
+            "email": "urp@comune.it",
+            "orari": {
+                "Lunedì": "9:00 - 12:30",
+                "Martedì": "9:00 - 12:30 / 15:00 - 17:00",
+                "Mercoledì": "chiuso",
+                "Giovedì": "9:00 - 12:30 / 15:00 - 17:00",
+                "Venerdì": "9:00 - 12:00"
+            }
+        },
+        "faq": [
+            {
+                "domanda": "Come rinnovo la carta d'identità?",
+                "risposta": "Prenota un appuntamento online dalla sezione Servizi oppure recati allo sportello anagrafe. Porta fototessera recente e documento scaduto. Costo 16,79 €."
+            },
+            {
+                "domanda": "Come faccio il cambio di residenza?",
+                "risposta": "Compila il modulo online nella sezione Servizi. Effetto immediato dalla presentazione. Entro 45 giorni un agente verifica i dati."
+            },
+            {
+                "domanda": "Come contesto la TARI?",
+                "risposta": "Dalla sezione Servizi scegli Contestazione TARI. Allega documentazione a supporto come planimetria o contratto di locazione."
+            },
+            {
+                "domanda": "Come iscrivo mio figlio alla mensa?",
+                "risposta": "Dalla sezione Servizi scegli Iscrizione Mensa Scolastica. Puoi allegare ISEE per agevolazione tariffaria. Iscrizioni aperte da settembre."
+            },
+            {
+                "domanda": "Quali documenti servono per l'asilo nido?",
+                "risposta": "ISEE, codice fiscale del bambino, documento d'identità genitore. Graduatoria per ISEE e criteri priorità (disabilità, genitore solo, fratello già iscritto)."
+            }
+        ],
+        "services": [
+            {
+                "id": "certificato_anagrafico",
+                "active": true,
+                "title": "Certificato Anagrafico",
+                "description": "Richiedi certificati anagrafici: residenza, stato di famiglia, nascita e altri",
+                "category": "Anagrafe",
+                "icon": "ti-file-certificate",
+                "ticket_category": "Anagrafe",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "tipo",
+                        "title": "Tipo di certificato",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tipo_certificato",
+                                "label": "Tipo di certificato richiesto",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Certificato di residenza",
+                                        "label": "Certificato di residenza"
+                                    },
+                                    {
+                                        "value": "Stato di famiglia",
+                                        "label": "Stato di famiglia"
+                                    },
+                                    {
+                                        "value": "Certificato di nascita",
+                                        "label": "Certificato di nascita"
+                                    },
+                                    {
+                                        "value": "Certificato di cittadinanza",
+                                        "label": "Certificato di cittadinanza"
+                                    },
+                                    {
+                                        "value": "Certificato di matrimonio",
+                                        "label": "Certificato di matrimonio"
+                                    },
+                                    {
+                                        "value": "Certificato di esistenza in vita",
+                                        "label": "Certificato di esistenza in vita"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "uso_certificato",
+                                "label": "Uso del certificato",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Uso personale",
+                                        "label": "Uso personale"
+                                    },
+                                    {
+                                        "value": "Uso amministrativo",
+                                        "label": "Uso amministrativo"
+                                    },
+                                    {
+                                        "value": "Uso legale",
+                                        "label": "Uso legale / giudiziario"
+                                    },
+                                    {
+                                        "value": "Uso estero",
+                                        "label": "Uso estero (con apostille)"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "n_copie",
+                                "label": "Numero di copie",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "1",
+                                        "label": "1 copia"
+                                    },
+                                    {
+                                        "value": "2",
+                                        "label": "2 copie"
+                                    },
+                                    {
+                                        "value": "3",
+                                        "label": "3 copie"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "intestatario",
+                        "title": "Dati dell'intestatario",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "int_nome",
+                                "label": "Nome",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Nome"
+                            },
+                            {
+                                "name": "int_cognome",
+                                "label": "Cognome",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Cognome"
+                            },
+                            {
+                                "name": "int_cf",
+                                "label": "Codice Fiscale",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "RSSMRA80A01H501U"
+                            },
+                            {
+                                "name": "int_nascita",
+                                "label": "Data di nascita",
+                                "type": "date",
+                                "required": true
+                            }
+                        ]
+                    },
+                    {
+                        "id": "consegna",
+                        "title": "Modalità di consegna",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "modalita_consegna",
+                                "label": "Come vuoi ricevere il certificato?",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Email (PDF)",
+                                        "label": "Via email (PDF)"
+                                    },
+                                    {
+                                        "value": "Sportello",
+                                        "label": "Ritiro allo sportello"
+                                    },
+                                    {
+                                        "value": "Posta",
+                                        "label": "Spedizione postale"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "email_consegna",
+                                "label": "Indirizzo email per la consegna",
+                                "type": "email",
+                                "required": true,
+                                "placeholder": "tua@email.it",
+                                "show_if": {
+                                    "field": "modalita_consegna",
+                                    "value": "Email (PDF)"
+                                }
+                            },
+                            {
+                                "name": "indirizzo_posta",
+                                "label": "Indirizzo per spedizione postale",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Via, n., CAP, Città",
+                                "show_if": {
+                                    "field": "modalita_consegna",
+                                    "value": "Posta"
+                                }
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Certificato richiesto",
+                        "field": "tipo_certificato"
+                    },
+                    {
+                        "label": "Uso",
+                        "field": "uso_certificato"
+                    },
+                    {
+                        "label": "Copie",
+                        "field": "n_copie"
+                    },
+                    {
+                        "label": "Intestatario",
+                        "fields": [
+                            "int_nome",
+                            "int_cognome"
+                        ]
+                    },
+                    {
+                        "label": "Consegna",
+                        "field": "modalita_consegna"
+                    }
+                ],
+                "pagopa": {
+                    "importo": 16.0,
+                    "causale": "Imposta di bollo certificato anagrafico"
+                }
+            },
+            {
+                "id": "cambio_residenza",
+                "active": true,
+                "title": "Cambio di Residenza",
+                "description": "Presenta la dichiarazione di cambio residenza nel Comune",
+                "category": "Anagrafe",
+                "icon": "ti-home-move",
+                "ticket_category": "Anagrafe",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "info",
+                        "title": "Informazioni importanti",
+                        "type": "info",
+                        "content": "<p>La dichiarazione di cambio residenza ha effetto dalla data di presentazione. Entro 45 giorni gli agenti comunali accerteranno la residenza dichiarata.</p><p><strong>Documenti necessari:</strong></p><ul><li>Documento di identità valido di tutti i componenti maggiorenni</li><li>Per cittadini extra-UE: permesso di soggiorno in corso di validità</li></ul><p>In caso di dichiarazioni false si applicano le sanzioni previste dall'art. 76 del D.P.R. 445/2000.</p>"
+                    },
+                    {
+                        "id": "richiedente",
+                        "title": "Dati del richiedente",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "nome",
+                                "label": "Nome",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Nome"
+                            },
+                            {
+                                "name": "cognome",
+                                "label": "Cognome",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Cognome"
+                            },
+                            {
+                                "name": "cf",
+                                "label": "Codice Fiscale",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "RSSMRA80A01H501U"
+                            },
+                            {
+                                "name": "data_nascita",
+                                "label": "Data di nascita",
+                                "type": "date",
+                                "required": true
+                            },
+                            {
+                                "name": "email",
+                                "label": "Email di contatto",
+                                "type": "email",
+                                "required": true,
+                                "placeholder": "tua@email.it"
+                            },
+                            {
+                                "name": "telefono",
+                                "label": "Telefono",
+                                "type": "text",
+                                "required": false,
+                                "placeholder": "+39 000 0000000"
+                            },
+                            {
+                                "name": "cittadinanza",
+                                "label": "Cittadinanza",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Italiana",
+                                        "label": "Italiana"
+                                    },
+                                    {
+                                        "value": "UE",
+                                        "label": "Unione Europea"
+                                    },
+                                    {
+                                        "value": "Extra-UE",
+                                        "label": "Extra-UE"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "nuovo_indirizzo",
+                        "title": "Nuovo indirizzo di residenza",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "via",
+                                "label": "Via / Piazza",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Via Roma"
+                            },
+                            {
+                                "name": "civico",
+                                "label": "N. civico",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "1"
+                            },
+                            {
+                                "name": "interno",
+                                "label": "Interno / Scala",
+                                "type": "text",
+                                "required": false
+                            },
+                            {
+                                "name": "cap",
+                                "label": "CAP",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "00000"
+                            },
+                            {
+                                "name": "comune",
+                                "label": "Comune",
+                                "type": "text",
+                                "required": true
+                            }
+                        ]
+                    },
+                    {
+                        "id": "nucleo",
+                        "title": "Nucleo familiare",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "n_componenti",
+                                "label": "Componenti che si trasferiscono",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Solo io",
+                                        "label": "Solo io"
+                                    },
+                                    {
+                                        "value": "2 persone",
+                                        "label": "2 persone"
+                                    },
+                                    {
+                                        "value": "3 persone",
+                                        "label": "3 persone"
+                                    },
+                                    {
+                                        "value": "4 persone",
+                                        "label": "4 persone"
+                                    },
+                                    {
+                                        "value": "5 o più persone",
+                                        "label": "5 o più persone"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "provenienza",
+                                "label": "Provenienza",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Stesso comune",
+                                        "label": "Da altro indirizzo nello stesso comune"
+                                    },
+                                    {
+                                        "value": "Altro comune italiano",
+                                        "label": "Da altro comune italiano"
+                                    },
+                                    {
+                                        "value": "Dall'estero",
+                                        "label": "Dall'estero"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "documenti",
+                        "title": "Documenti allegati",
+                        "type": "document",
+                        "fields": [
+                            {
+                                "name": "doc_identita",
+                                "label": "Documento di identità (fronte/retro)",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "permesso_soggiorno",
+                                "label": "Permesso di soggiorno",
+                                "type": "file",
+                                "required": false,
+                                "show_if": {
+                                    "field": "cittadinanza",
+                                    "value_not": "Italiana"
+                                }
+                            },
+                            {
+                                "name": "note_aggiuntive",
+                                "label": "Note aggiuntive",
+                                "type": "textarea",
+                                "required": false,
+                                "placeholder": "Eventuali informazioni aggiuntive..."
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Richiedente",
+                        "fields": [
+                            "nome",
+                            "cognome"
+                        ]
+                    },
+                    {
+                        "label": "Codice Fiscale",
+                        "field": "cf"
+                    },
+                    {
+                        "label": "Nuovo indirizzo",
+                        "fields": [
+                            "via",
+                            "civico",
+                            "comune"
+                        ]
+                    },
+                    {
+                        "label": "Componenti nucleo",
+                        "field": "n_componenti"
+                    },
+                    {
+                        "label": "Provenienza",
+                        "field": "provenienza"
+                    }
+                ]
+            },
+            {
+                "id": "carta_identita",
+                "active": true,
+                "title": "Carta d'Identità Elettronica",
+                "description": "Prenota il rilascio o rinnovo della Carta d'Identità Elettronica (CIE)",
+                "category": "Anagrafe",
+                "icon": "ti-id-badge",
+                "ticket_category": "Anagrafe",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "info",
+                        "title": "Prima di procedere",
+                        "type": "info",
+                        "content": "<p>Il rilascio della CIE richiede la <strong>presenza fisica</strong> dell'interessato allo sportello. Tramite questo servizio puoi fornire i dati necessari e prenotare un appuntamento.</p><p><strong>Portare allo sportello:</strong></p><ul><li>Vecchio documento (CIE o carta d'identità cartacea)</li><li>1 fototessera recente</li><li>Codice fiscale (tessera sanitaria)</li><li>Importo di € 22,21 (pagabile con PagoPA)</li></ul>"
+                    },
+                    {
+                        "id": "richiedente",
+                        "title": "Dati del richiedente",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "nome",
+                                "label": "Nome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "cognome",
+                                "label": "Cognome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "cf",
+                                "label": "Codice Fiscale",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "RSSMRA80A01H501U"
+                            },
+                            {
+                                "name": "data_nascita",
+                                "label": "Data di nascita",
+                                "type": "date",
+                                "required": true
+                            },
+                            {
+                                "name": "email",
+                                "label": "Email di contatto",
+                                "type": "email",
+                                "required": true
+                            },
+                            {
+                                "name": "telefono",
+                                "label": "Telefono",
+                                "type": "text",
+                                "required": false
+                            },
+                            {
+                                "name": "tipo_richiesta",
+                                "label": "Tipo di richiesta",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Primo rilascio",
+                                        "label": "Primo rilascio"
+                                    },
+                                    {
+                                        "value": "Rinnovo",
+                                        "label": "Rinnovo (documento scaduto o in scadenza)"
+                                    },
+                                    {
+                                        "value": "Sostituzione per deterioramento",
+                                        "label": "Sostituzione per deterioramento"
+                                    },
+                                    {
+                                        "value": "Sostituzione per smarrimento/furto",
+                                        "label": "Sostituzione per smarrimento o furto"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "appuntamento",
+                        "title": "Scegli un appuntamento",
+                        "type": "appointment",
+                        "agenda_type_code": "PA_APPOINTMENT"
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Richiedente",
+                        "fields": [
+                            "nome",
+                            "cognome"
+                        ]
+                    },
+                    {
+                        "label": "Codice Fiscale",
+                        "field": "cf"
+                    },
+                    {
+                        "label": "Tipo richiesta",
+                        "field": "tipo_richiesta"
+                    },
+                    {
+                        "label": "Appuntamento",
+                        "value": "_slot_label"
+                    }
+                ],
+                "pagopa": {
+                    "importo": 16.79,
+                    "causale": "Carta d'Identita' Elettronica"
+                }
+            },
+            {
+                "id": "contestazione_tari",
+                "active": true,
+                "title": "Contestazione Avviso TARI",
+                "description": "Presenta un'istanza di contestazione o riesame del tuo avviso TARI",
+                "category": "Tributi",
+                "icon": "ti-receipt-tax",
+                "ticket_category": "Tributi",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "avviso",
+                        "title": "Dati dell'avviso",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "num_avviso",
+                                "label": "Numero avviso",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Es. AV2025-000123"
+                            },
+                            {
+                                "name": "anno_tari",
+                                "label": "Anno di riferimento TARI",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "2025",
+                                        "label": "2025"
+                                    },
+                                    {
+                                        "value": "2024",
+                                        "label": "2024"
+                                    },
+                                    {
+                                        "value": "2023",
+                                        "label": "2023"
+                                    },
+                                    {
+                                        "value": "2022",
+                                        "label": "2022"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "importo_avviso",
+                                "label": "Importo avviso (€)",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "0,00"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "immobile",
+                        "title": "Immobile oggetto di contestazione",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "imm_via",
+                                "label": "Via / Piazza",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "imm_civico",
+                                "label": "N. civico",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "imm_tipo",
+                                "label": "Tipo immobile",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Abitazione principale",
+                                        "label": "Abitazione principale"
+                                    },
+                                    {
+                                        "value": "Seconda casa",
+                                        "label": "Seconda casa / pertinenza"
+                                    },
+                                    {
+                                        "value": "Locale commerciale",
+                                        "label": "Locale commerciale"
+                                    },
+                                    {
+                                        "value": "Ufficio",
+                                        "label": "Ufficio"
+                                    },
+                                    {
+                                        "value": "Altro",
+                                        "label": "Altro"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "imm_mq",
+                                "label": "Superficie (mq)",
+                                "type": "text",
+                                "required": false,
+                                "placeholder": "Es. 80"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "motivo",
+                        "title": "Motivo della contestazione",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tipo_contestazione",
+                                "label": "Tipo di contestazione",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Errata superficie catastale",
+                                        "label": "Errata superficie catastale"
+                                    },
+                                    {
+                                        "value": "Applicazione tariffa errata",
+                                        "label": "Applicazione tariffa errata"
+                                    },
+                                    {
+                                        "value": "Agevolazione non applicata",
+                                        "label": "Agevolazione non applicata"
+                                    },
+                                    {
+                                        "value": "Immobile non occupato",
+                                        "label": "Immobile non occupato / disabitato"
+                                    },
+                                    {
+                                        "value": "Doppia imposizione",
+                                        "label": "Doppia imposizione"
+                                    },
+                                    {
+                                        "value": "Altro",
+                                        "label": "Altro motivo"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "descrizione_contestazione",
+                                "label": "Descrizione dettagliata",
+                                "type": "textarea",
+                                "required": true,
+                                "placeholder": "Descrivi il motivo della tua contestazione..."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "documenti",
+                        "title": "Documenti a supporto",
+                        "type": "document",
+                        "fields": [
+                            {
+                                "name": "avviso_file",
+                                "label": "Copia avviso TARI",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "doc_identita",
+                                "label": "Documento di identità",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "doc_supporto",
+                                "label": "Documentazione a supporto (visura, contratto, ecc.)",
+                                "type": "file",
+                                "required": false
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Avviso n.",
+                        "field": "num_avviso"
+                    },
+                    {
+                        "label": "Anno TARI",
+                        "field": "anno_tari"
+                    },
+                    {
+                        "label": "Immobile",
+                        "fields": [
+                            "imm_via",
+                            "imm_civico"
+                        ]
+                    },
+                    {
+                        "label": "Tipo immobile",
+                        "field": "imm_tipo"
+                    },
+                    {
+                        "label": "Motivo",
+                        "field": "tipo_contestazione"
+                    }
+                ]
+            },
+            {
+                "id": "iscrizione_mensa",
+                "active": true,
+                "title": "Iscrizione Mensa Scolastica",
+                "description": "Iscrivi il tuo bambino al servizio di mensa scolastica comunale",
+                "category": "Scuola",
+                "icon": "ti-school",
+                "ticket_category": "Scuola",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "bambino",
+                        "title": "Dati dell'alunno",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "bambino_nome",
+                                "label": "Nome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "bambino_cognome",
+                                "label": "Cognome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "bambino_cf",
+                                "label": "Codice Fiscale",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "bambino_nascita",
+                                "label": "Data di nascita",
+                                "type": "date",
+                                "required": true
+                            }
+                        ]
+                    },
+                    {
+                        "id": "scuola",
+                        "title": "Dati scolastici",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "anno_scolastico",
+                                "label": "Anno scolastico",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "2025/2026",
+                                        "label": "2025/2026"
+                                    },
+                                    {
+                                        "value": "2026/2027",
+                                        "label": "2026/2027"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "ordine_scuola",
+                                "label": "Ordine di scuola",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Nido d'infanzia",
+                                        "label": "Nido d'infanzia"
+                                    },
+                                    {
+                                        "value": "Scuola dell'infanzia",
+                                        "label": "Scuola dell'infanzia"
+                                    },
+                                    {
+                                        "value": "Scuola primaria",
+                                        "label": "Scuola primaria"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "plesso",
+                                "label": "Plesso scolastico",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Nome della scuola"
+                            },
+                            {
+                                "name": "classe_sezione",
+                                "label": "Classe / Sezione",
+                                "type": "text",
+                                "required": false,
+                                "placeholder": "Es. 2A"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "tariffe",
+                        "title": "Fascia tariffaria ISEE",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "fascia_isee",
+                                "label": "Fascia ISEE",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Fascia 1 (fino a € 5.000)",
+                                        "label": "Fascia 1 – fino a € 5.000"
+                                    },
+                                    {
+                                        "value": "Fascia 2 (€ 5.001–10.000)",
+                                        "label": "Fascia 2 – da € 5.001 a € 10.000"
+                                    },
+                                    {
+                                        "value": "Fascia 3 (€ 10.001–20.000)",
+                                        "label": "Fascia 3 – da € 10.001 a € 20.000"
+                                    },
+                                    {
+                                        "value": "Fascia 4 (oltre € 20.000)",
+                                        "label": "Fascia 4 – oltre € 20.000"
+                                    },
+                                    {
+                                        "value": "Nessuna ISEE (tariffa massima)",
+                                        "label": "Nessuna ISEE presentata (tariffa massima)"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "dieta",
+                        "title": "Esigenze alimentari",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tipo_dieta",
+                                "label": "Tipo di dieta",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Standard",
+                                        "label": "Dieta standard"
+                                    },
+                                    {
+                                        "value": "Vegetariana",
+                                        "label": "Dieta vegetariana"
+                                    },
+                                    {
+                                        "value": "Senza glutine",
+                                        "label": "Dieta senza glutine (celiachia certificata)"
+                                    },
+                                    {
+                                        "value": "Senza lattosio",
+                                        "label": "Dieta senza lattosio"
+                                    },
+                                    {
+                                        "value": "Religiosa",
+                                        "label": "Dieta per motivi religiosi"
+                                    },
+                                    {
+                                        "value": "Personalizzata",
+                                        "label": "Dieta personalizzata (certificazione medica)"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "certificato_medico",
+                                "label": "Certificato medico o specialistico",
+                                "type": "file",
+                                "required": false,
+                                "show_if": {
+                                    "field": "tipo_dieta",
+                                    "value_not": "Standard"
+                                }
+                            },
+                            {
+                                "name": "allergie_note",
+                                "label": "Note su allergie o intolleranze",
+                                "type": "textarea",
+                                "required": false,
+                                "placeholder": "Specificare eventuali allergie documentate..."
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Alunno",
+                        "fields": [
+                            "bambino_nome",
+                            "bambino_cognome"
+                        ]
+                    },
+                    {
+                        "label": "Anno scolastico",
+                        "field": "anno_scolastico"
+                    },
+                    {
+                        "label": "Scuola",
+                        "field": "plesso"
+                    },
+                    {
+                        "label": "Fascia ISEE",
+                        "field": "fascia_isee"
+                    },
+                    {
+                        "label": "Dieta",
+                        "field": "tipo_dieta"
+                    }
+                ]
+            },
+            {
+                "id": "iscrizione_asilo_nido",
+                "active": true,
+                "title": "Iscrizione Asilo Nido",
+                "description": "Richiedi l'iscrizione al nido d'infanzia comunale per l'anno educativo",
+                "category": "Scuola",
+                "icon": "ti-baby-carriage",
+                "ticket_category": "Scuola",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "bambino",
+                        "title": "Dati del bambino",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "bambino_nome",
+                                "label": "Nome del bambino",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "bambino_cognome",
+                                "label": "Cognome del bambino",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "bambino_cf",
+                                "label": "Codice Fiscale del bambino",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "bambino_nascita",
+                                "label": "Data di nascita",
+                                "type": "date",
+                                "required": true
+                            },
+                            {
+                                "name": "genitore_nome",
+                                "label": "Nome genitore / tutore",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "genitore_email",
+                                "label": "Email genitore",
+                                "type": "email",
+                                "required": true
+                            },
+                            {
+                                "name": "genitore_telefono",
+                                "label": "Telefono genitore",
+                                "type": "text",
+                                "required": true
+                            }
+                        ]
+                    },
+                    {
+                        "id": "preferenze",
+                        "title": "Preferenze struttura",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "anno_educativo",
+                                "label": "Anno educativo",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "2025/2026",
+                                        "label": "2025/2026"
+                                    },
+                                    {
+                                        "value": "2026/2027",
+                                        "label": "2026/2027"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "struttura_preferita",
+                                "label": "Struttura preferita",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Nido Centrale",
+                                        "label": "Nido Centrale"
+                                    },
+                                    {
+                                        "value": "Nido Quartiere Est",
+                                        "label": "Nido Quartiere Est"
+                                    },
+                                    {
+                                        "value": "Nido Quartiere Ovest",
+                                        "label": "Nido Quartiere Ovest"
+                                    },
+                                    {
+                                        "value": "Nessuna preferenza",
+                                        "label": "Nessuna preferenza"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "fascia_oraria",
+                                "label": "Fascia oraria richiesta",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Part-time mattino (7:30-13:00)",
+                                        "label": "Part-time mattino (7:30–13:00)"
+                                    },
+                                    {
+                                        "value": "Part-time pomeriggio (13:00-18:00)",
+                                        "label": "Part-time pomeriggio (13:00–18:00)"
+                                    },
+                                    {
+                                        "value": "Full-time (7:30-18:00)",
+                                        "label": "Full-time (7:30–18:00)"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "isee",
+                        "title": "Documentazione ISEE",
+                        "type": "document",
+                        "fields": [
+                            {
+                                "name": "isee_file",
+                                "label": "Attestazione ISEE in corso di validità",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "doc_nascita",
+                                "label": "Estratto / certificato di nascita",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "note_sanitarie",
+                                "label": "Note sanitarie o esigenze speciali",
+                                "type": "textarea",
+                                "required": false
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Bambino",
+                        "fields": [
+                            "bambino_nome",
+                            "bambino_cognome"
+                        ]
+                    },
+                    {
+                        "label": "Anno educativo",
+                        "field": "anno_educativo"
+                    },
+                    {
+                        "label": "Struttura",
+                        "field": "struttura_preferita"
+                    },
+                    {
+                        "label": "Fascia oraria",
+                        "field": "fascia_oraria"
+                    }
+                ]
+            },
+            {
+                "id": "accesso_atti",
+                "active": true,
+                "title": "Accesso agli Atti",
+                "description": "Richiedi l'accesso a documenti amministrativi ai sensi della L. 241/90",
+                "category": "Trasparenza",
+                "icon": "ti-folders",
+                "ticket_category": "Trasparenza",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "richiedente",
+                        "title": "Dati del richiedente",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "nome",
+                                "label": "Nome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "cognome",
+                                "label": "Cognome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "cf",
+                                "label": "Codice Fiscale",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "email",
+                                "label": "Email",
+                                "type": "email",
+                                "required": true
+                            },
+                            {
+                                "name": "telefono",
+                                "label": "Telefono",
+                                "type": "text",
+                                "required": false
+                            },
+                            {
+                                "name": "in_qualita_di",
+                                "label": "Agisce in qualità di",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Soggetto direttamente interessato",
+                                        "label": "Soggetto direttamente interessato"
+                                    },
+                                    {
+                                        "value": "Delegato / Procuratore",
+                                        "label": "Delegato / Procuratore"
+                                    },
+                                    {
+                                        "value": "Professionista",
+                                        "label": "Professionista (avvocato, tecnico, ecc.)"
+                                    },
+                                    {
+                                        "value": "Ente pubblico",
+                                        "label": "Ente o P.A."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "documento",
+                        "title": "Documento richiesto",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tipo_documento",
+                                "label": "Tipo di documento",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Delibera / Determinazione",
+                                        "label": "Delibera / Determinazione"
+                                    },
+                                    {
+                                        "value": "Atti edilizi / urbanistici",
+                                        "label": "Atti edilizi / urbanistici"
+                                    },
+                                    {
+                                        "value": "Atti anagrafici / stato civile",
+                                        "label": "Atti anagrafici / stato civile"
+                                    },
+                                    {
+                                        "value": "Contratti e convenzioni",
+                                        "label": "Contratti e convenzioni"
+                                    },
+                                    {
+                                        "value": "Verbali di gara / commissione",
+                                        "label": "Verbali di gara / commissione"
+                                    },
+                                    {
+                                        "value": "Altro documento amministrativo",
+                                        "label": "Altro documento amministrativo"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "ufficio_competente",
+                                "label": "Ufficio / Settore",
+                                "type": "text",
+                                "required": true,
+                                "placeholder": "Es. Ufficio Tecnico, Anagrafe..."
+                            },
+                            {
+                                "name": "anno_riferimento",
+                                "label": "Anno di riferimento",
+                                "type": "text",
+                                "required": false,
+                                "placeholder": "Es. 2024"
+                            },
+                            {
+                                "name": "descrizione_documento",
+                                "label": "Descrizione del documento",
+                                "type": "textarea",
+                                "required": true,
+                                "placeholder": "Descrivere il documento richiesto con tutti gli estremi conosciuti..."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "motivazione",
+                        "title": "Motivazione e modalità di accesso",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "motivazione",
+                                "label": "Motivazione della richiesta",
+                                "type": "textarea",
+                                "required": true,
+                                "placeholder": "Illustrare l'interesse diretto, concreto e attuale alla richiesta..."
+                            },
+                            {
+                                "name": "modalita_accesso",
+                                "label": "Modalità di accesso richiesta",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Visione",
+                                        "label": "Visione (senza estrazione copia)"
+                                    },
+                                    {
+                                        "value": "Copia semplice",
+                                        "label": "Estrazione copia semplice"
+                                    },
+                                    {
+                                        "value": "Copia autentica",
+                                        "label": "Estrazione copia autentica"
+                                    },
+                                    {
+                                        "value": "Invio per email",
+                                        "label": "Invio documenti per email"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Richiedente",
+                        "fields": [
+                            "nome",
+                            "cognome"
+                        ]
+                    },
+                    {
+                        "label": "In qualità di",
+                        "field": "in_qualita_di"
+                    },
+                    {
+                        "label": "Tipo documento",
+                        "field": "tipo_documento"
+                    },
+                    {
+                        "label": "Ufficio",
+                        "field": "ufficio_competente"
+                    },
+                    {
+                        "label": "Modalità di accesso",
+                        "field": "modalita_accesso"
+                    }
+                ]
+            },
+            {
+                "id": "contributi_sociali",
+                "active": true,
+                "title": "Contributi e Agevolazioni Sociali",
+                "description": "Richiedi contributi, agevolazioni o bonus comunali per famiglie in difficoltà",
+                "category": "Sociale",
+                "icon": "ti-heart-handshake",
+                "ticket_category": "Sociale",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "tipo",
+                        "title": "Tipo di contributo",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tipo_contributo",
+                                "label": "Contributo richiesto",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Contributo affitto",
+                                        "label": "Contributo per il pagamento del canone di affitto"
+                                    },
+                                    {
+                                        "value": "Bonus utenze",
+                                        "label": "Bonus utenze (luce, gas, acqua)"
+                                    },
+                                    {
+                                        "value": "Sostegno alimentare",
+                                        "label": "Pacchi alimentari / sostegno alla spesa"
+                                    },
+                                    {
+                                        "value": "Contributo per disabilità",
+                                        "label": "Contributo per disabilità o non autosufficienza"
+                                    },
+                                    {
+                                        "value": "Fondo di solidarietà",
+                                        "label": "Fondo di solidarietà per emergenze"
+                                    },
+                                    {
+                                        "value": "Altra agevolazione sociale",
+                                        "label": "Altra agevolazione sociale"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "urgenza",
+                                "label": "Situazione di urgenza",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Sì, situazione urgente",
+                                        "label": "Sì, situazione urgente"
+                                    },
+                                    {
+                                        "value": "No, richiesta ordinaria",
+                                        "label": "No, richiesta ordinaria"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "nucleo",
+                        "title": "Composizione del nucleo familiare",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "n_componenti",
+                                "label": "Numero componenti nucleo",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "1 (singolo)",
+                                        "label": "1 (singolo)"
+                                    },
+                                    {
+                                        "value": "2 componenti",
+                                        "label": "2 componenti"
+                                    },
+                                    {
+                                        "value": "3 componenti",
+                                        "label": "3 componenti"
+                                    },
+                                    {
+                                        "value": "4 componenti",
+                                        "label": "4 componenti"
+                                    },
+                                    {
+                                        "value": "5 o più componenti",
+                                        "label": "5 o più componenti"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "presenza_disabili",
+                                "label": "Presenza di persone con disabilità nel nucleo",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Sì",
+                                        "label": "Sì"
+                                    },
+                                    {
+                                        "value": "No",
+                                        "label": "No"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "presenza_minori",
+                                "label": "Presenza di minori nel nucleo",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Sì",
+                                        "label": "Sì"
+                                    },
+                                    {
+                                        "value": "No",
+                                        "label": "No"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "situazione_lavorativa",
+                                "label": "Situazione lavorativa del richiedente",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Occupato",
+                                        "label": "Occupato"
+                                    },
+                                    {
+                                        "value": "Disoccupato",
+                                        "label": "Disoccupato"
+                                    },
+                                    {
+                                        "value": "In cassa integrazione",
+                                        "label": "In cassa integrazione"
+                                    },
+                                    {
+                                        "value": "Pensionato",
+                                        "label": "Pensionato"
+                                    },
+                                    {
+                                        "value": "Inoccupato",
+                                        "label": "Inoccupato / mai occupato"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "documenti_reddito",
+                        "title": "Documentazione reddituale",
+                        "type": "document",
+                        "fields": [
+                            {
+                                "name": "isee_file",
+                                "label": "DSU / Attestazione ISEE",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "doc_identita",
+                                "label": "Documento di identità",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "doc_reddito",
+                                "label": "Ultima dichiarazione dei redditi (se disponibile)",
+                                "type": "file",
+                                "required": false
+                            },
+                            {
+                                "name": "descrizione_situazione",
+                                "label": "Descrizione della situazione di difficoltà",
+                                "type": "textarea",
+                                "required": true,
+                                "placeholder": "Descrivere brevemente la situazione che motiva la richiesta..."
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Contributo richiesto",
+                        "field": "tipo_contributo"
+                    },
+                    {
+                        "label": "Urgenza",
+                        "field": "urgenza"
+                    },
+                    {
+                        "label": "Componenti nucleo",
+                        "field": "n_componenti"
+                    },
+                    {
+                        "label": "Situazione lavorativa",
+                        "field": "situazione_lavorativa"
+                    }
+                ]
+            },
+            {
+                "id": "cila_scia",
+                "active": true,
+                "title": "CILA / SCIA Edilizia",
+                "description": "Presenta la Comunicazione di Inizio Lavori (CILA) o la Segnalazione Certificata di Inizio Attività (SCIA)",
+                "category": "Edilizia",
+                "icon": "ti-building-community",
+                "ticket_category": "Edilizia",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "tipo",
+                        "title": "Tipo di pratica",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tipo_pratica",
+                                "label": "Tipo di pratica edilizia",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "CILA - Manutenzione straordinaria",
+                                        "label": "CILA – Manutenzione straordinaria"
+                                    },
+                                    {
+                                        "value": "CILA - Restauro conservativo",
+                                        "label": "CILA – Restauro e risanamento conservativo"
+                                    },
+                                    {
+                                        "value": "CILA - Opere interne",
+                                        "label": "CILA – Opere interne"
+                                    },
+                                    {
+                                        "value": "SCIA - Ristrutturazione lieve",
+                                        "label": "SCIA – Ristrutturazione edilizia (lieve)"
+                                    },
+                                    {
+                                        "value": "SCIA - Ristrutturazione pesante",
+                                        "label": "SCIA – Ristrutturazione edilizia (pesante)"
+                                    },
+                                    {
+                                        "value": "SCIA - Cambio destinazione d'uso",
+                                        "label": "SCIA – Cambio destinazione d'uso"
+                                    },
+                                    {
+                                        "value": "Super-SCIA",
+                                        "label": "Super-SCIA (alternativa a Permesso di Costruire)"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "data_inizio_lavori",
+                                "label": "Data prevista inizio lavori",
+                                "type": "date",
+                                "required": true
+                            },
+                            {
+                                "name": "durata_lavori",
+                                "label": "Durata stimata lavori",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Meno di 30 giorni",
+                                        "label": "Meno di 30 giorni"
+                                    },
+                                    {
+                                        "value": "30–90 giorni",
+                                        "label": "30–90 giorni"
+                                    },
+                                    {
+                                        "value": "90–180 giorni",
+                                        "label": "90–180 giorni"
+                                    },
+                                    {
+                                        "value": "Oltre 180 giorni",
+                                        "label": "Oltre 180 giorni"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "immobile",
+                        "title": "Dati catastali dell'immobile",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "imm_via",
+                                "label": "Via / Piazza",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "imm_civico",
+                                "label": "N. civico",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "imm_foglio",
+                                "label": "Foglio catastale",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "imm_mappale",
+                                "label": "Particella / Mappale",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "imm_piano",
+                                "label": "Piano",
+                                "type": "text",
+                                "required": false,
+                                "placeholder": "Es. 1° piano, PT, seminterrato"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "tecnico",
+                        "title": "Dati del tecnico progettista",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "tecnico_nome",
+                                "label": "Nome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "tecnico_cognome",
+                                "label": "Cognome",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "tecnico_cf",
+                                "label": "Codice Fiscale",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "tecnico_ordine",
+                                "label": "Ordine professionale",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Architetto",
+                                        "label": "Architetto"
+                                    },
+                                    {
+                                        "value": "Ingegnere",
+                                        "label": "Ingegnere"
+                                    },
+                                    {
+                                        "value": "Geometra",
+                                        "label": "Geometra"
+                                    },
+                                    {
+                                        "value": "Perito edile",
+                                        "label": "Perito edile"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "tecnico_n_iscrizione",
+                                "label": "N. iscrizione albo",
+                                "type": "text",
+                                "required": true
+                            },
+                            {
+                                "name": "tecnico_pec",
+                                "label": "PEC del tecnico",
+                                "type": "email",
+                                "required": true,
+                                "placeholder": "tecnico@pec.it"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "consulenza",
+                        "title": "Appuntamento pre-istruttoria (facoltativo)",
+                        "type": "appointment",
+                        "agenda_type_code": "PA_EDILIZIA"
+                    },
+                    {
+                        "id": "documenti",
+                        "title": "Allegati tecnici",
+                        "type": "document",
+                        "fields": [
+                            {
+                                "name": "relazione_tecnica",
+                                "label": "Relazione tecnica asseverata",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "planimetrie",
+                                "label": "Planimetrie (stato attuale e di progetto)",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "doc_proprieta",
+                                "label": "Titolo di proprietà / procura",
+                                "type": "file",
+                                "required": true
+                            },
+                            {
+                                "name": "computo_metrico",
+                                "label": "Computo metrico estimativo",
+                                "type": "file",
+                                "required": false
+                            },
+                            {
+                                "name": "altri_allegati",
+                                "label": "Altri allegati tecnici",
+                                "type": "file",
+                                "required": false
+                            }
+                        ]
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Tipo pratica",
+                        "field": "tipo_pratica"
+                    },
+                    {
+                        "label": "Immobile",
+                        "fields": [
+                            "imm_via",
+                            "imm_civico"
+                        ]
+                    },
+                    {
+                        "label": "Tecnico",
+                        "fields": [
+                            "tecnico_nome",
+                            "tecnico_cognome"
+                        ]
+                    },
+                    {
+                        "label": "Inizio lavori",
+                        "field": "data_inizio_lavori"
+                    },
+                    {
+                        "label": "Appuntamento pre-istruttoria",
+                        "value": "_slot_label"
+                    }
+                ]
+            },
+            {
+                "id": "orientamento_lavoro",
+                "active": true,
+                "title": "Orientamento al Lavoro",
+                "description": "Accedi al servizio di orientamento, consulenza e supporto alla ricerca di lavoro",
+                "category": "Lavoro",
+                "icon": "ti-briefcase",
+                "ticket_category": "Lavoro",
+                "ticket_priority": "Normal",
+                "steps": [
+                    {
+                        "id": "situazione",
+                        "title": "La tua situazione attuale",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "occupazione_attuale",
+                                "label": "Situazione occupazionale",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Disoccupato/a (mai lavorato)",
+                                        "label": "Disoccupato/a (mai lavorato)"
+                                    },
+                                    {
+                                        "value": "In cerca di nuovo lavoro",
+                                        "label": "Occupato ma in cerca di nuovo lavoro"
+                                    },
+                                    {
+                                        "value": "NEET (non lavoro e non studio)",
+                                        "label": "Non lavoro e non studio (NEET)"
+                                    },
+                                    {
+                                        "value": "In cassa integrazione",
+                                        "label": "In cassa integrazione / mobilità"
+                                    },
+                                    {
+                                        "value": "Studente / neolaureato",
+                                        "label": "Studente / neolaureato"
+                                    },
+                                    {
+                                        "value": "Pensionato attivo",
+                                        "label": "Pensionato in cerca di occupazione part-time"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "titolo_studio",
+                                "label": "Titolo di studio",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Licenza media",
+                                        "label": "Licenza media"
+                                    },
+                                    {
+                                        "value": "Diploma",
+                                        "label": "Diploma di scuola secondaria"
+                                    },
+                                    {
+                                        "value": "Qualifica professionale",
+                                        "label": "Qualifica professionale"
+                                    },
+                                    {
+                                        "value": "Laurea triennale",
+                                        "label": "Laurea triennale"
+                                    },
+                                    {
+                                        "value": "Laurea magistrale",
+                                        "label": "Laurea magistrale / specialistica"
+                                    },
+                                    {
+                                        "value": "Post-laurea",
+                                        "label": "Dottorato / Master / Specializzazione"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "anni_esperienza",
+                                "label": "Anni di esperienza lavorativa",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Nessuna esperienza",
+                                        "label": "Nessuna esperienza"
+                                    },
+                                    {
+                                        "value": "Meno di 2 anni",
+                                        "label": "Meno di 2 anni"
+                                    },
+                                    {
+                                        "value": "2–5 anni",
+                                        "label": "2–5 anni"
+                                    },
+                                    {
+                                        "value": "5–10 anni",
+                                        "label": "5–10 anni"
+                                    },
+                                    {
+                                        "value": "Oltre 10 anni",
+                                        "label": "Oltre 10 anni"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "obiettivi",
+                        "title": "Obiettivi e disponibilità",
+                        "type": "fields",
+                        "fields": [
+                            {
+                                "name": "settore_interesse",
+                                "label": "Settore di interesse",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Amministrativo / Segretariale",
+                                        "label": "Amministrativo / Segretariale"
+                                    },
+                                    {
+                                        "value": "IT / Informatica / Digitale",
+                                        "label": "IT / Informatica / Digitale"
+                                    },
+                                    {
+                                        "value": "Commercio / Vendite",
+                                        "label": "Commercio / Vendite"
+                                    },
+                                    {
+                                        "value": "Turismo / Ristorazione",
+                                        "label": "Turismo / Ristorazione"
+                                    },
+                                    {
+                                        "value": "Edilizia / Artigianato",
+                                        "label": "Edilizia / Artigianato"
+                                    },
+                                    {
+                                        "value": "Sanità / Assistenza / Cura",
+                                        "label": "Sanità / Assistenza / Cura"
+                                    },
+                                    {
+                                        "value": "Istruzione / Formazione",
+                                        "label": "Istruzione / Formazione"
+                                    },
+                                    {
+                                        "value": "Altro settore",
+                                        "label": "Altro settore"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "disponibilita",
+                                "label": "Disponibilità oraria",
+                                "type": "select",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Full-time",
+                                        "label": "Full-time"
+                                    },
+                                    {
+                                        "value": "Part-time mattino",
+                                        "label": "Part-time mattino"
+                                    },
+                                    {
+                                        "value": "Part-time pomeriggio",
+                                        "label": "Part-time pomeriggio"
+                                    },
+                                    {
+                                        "value": "Qualsiasi orario",
+                                        "label": "Qualsiasi orario"
+                                    },
+                                    {
+                                        "value": "Solo weekend",
+                                        "label": "Solo weekend / festivi"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "tipo_servizio",
+                                "label": "Servizio richiesto",
+                                "type": "radio",
+                                "required": true,
+                                "options": [
+                                    {
+                                        "value": "Colloquio di orientamento",
+                                        "label": "Colloquio di orientamento generale"
+                                    },
+                                    {
+                                        "value": "Revisione CV",
+                                        "label": "Revisione e stesura del curriculum"
+                                    },
+                                    {
+                                        "value": "Consulenza imprenditoria",
+                                        "label": "Consulenza per avvio attività / imprenditoria"
+                                    },
+                                    {
+                                        "value": "Informazioni tirocini",
+                                        "label": "Informazioni su tirocini e stage"
+                                    }
+                                ]
+                            },
+                            {
+                                "name": "note",
+                                "label": "Note aggiuntive (facoltative)",
+                                "type": "textarea",
+                                "required": false,
+                                "placeholder": "Aggiungi informazioni utili al colloquio..."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "appuntamento",
+                        "title": "Prenota il colloquio",
+                        "type": "appointment",
+                        "agenda_type_code": "PA_ORIENTAMENTO"
+                    }
+                ],
+                "summary_template": [
+                    {
+                        "label": "Situazione",
+                        "field": "occupazione_attuale"
+                    },
+                    {
+                        "label": "Settore interesse",
+                        "field": "settore_interesse"
+                    },
+                    {
+                        "label": "Servizio",
+                        "field": "tipo_servizio"
+                    },
+                    {
+                        "label": "Appuntamento",
+                        "value": "_slot_label"
+                    }
+                ]
+            }
+        ],
+        "spid": {
+            "enabled": true,
+            "demo_username": "antonio.davino@accenture.com",
+            "demo_password": "",
+            "demo_firstname": "Mario",
+            "demo_lastname": "Rossi",
+            "demo_cf": "DVNNTN78S13G812I",
+            "demo_birth_date": "1980-01-01",
+            "demo_phone": "3331234567",
+            "demo_address": "Via Roma 1",
+            "demo_city": "Roma",
+            "demo_cap": "00100",
+            "entityId": "",
+            "assertionConsumerServiceUrl": "",
+            "button_size": "medium",
+            "idp": []
+        },
+        "privacy": {
+            "titolare": "Comune di Demo",
+            "dpo_email": "dpo@comune.it",
+            "privacy_url": "#privacy-policy",
+            "cookie_url": "#cookie-policy",
+            "retention_days": 730
+        },
+        "cookie_banner": {
+            "enabled": true
+        },
+        "pagopa": {
+            "enabled": true,
+            "demo_mode": true,
+            "pa_id_fiscale": "01234567890",
+            "pa_nome": "Comune di Demo",
+            "checkout_url": "https://checkout.pagopa.it/pay",
+            "tariffario": {
+                "carta_identita": {
+                    "importo": 16.79,
+                    "causale": "Carta d'Identita' Elettronica"
+                },
+                "certificato_anagrafico": {
+                    "importo": 16.0,
+                    "causale": "Imposta di bollo certificato anagrafico"
+                },
+                "autenticazione_firma": {
+                    "importo": 0.52,
+                    "causale": "Diritti autenticazione firme"
+                }
+            }
+        }
+    }
+}

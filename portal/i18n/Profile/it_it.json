@@ -1,0 +1,15 @@
+{
+  "Name":"Nome",
+  "Primary Email":"Email Principale",
+  "Secondary Email":"Email Secondaria",
+  "Mobile Phone":"Cellulare",
+  "Office Phone":"Telefono Ufficio",
+  "_start for CompanyInfo":"keys",
+  "Website":"Sito Web",
+  "Email":"Email Principale",
+  "Phone":"Telefono Principale",
+  "Personal Details":"Dati Personali",
+  "Company Details":"Dati Azienda",
+  "Primary Phone":"Telefono Principale",
+  "Primary Email":"Email Principale"
+}
