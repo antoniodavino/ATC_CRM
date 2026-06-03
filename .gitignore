@@ -1,3 +1,4 @@
 vendor/*
 !vendor/.htaccess
-.vscode/*
+.vscode/*logs/
+storage/
